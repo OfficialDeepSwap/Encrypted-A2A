@@ -1,0 +1,29 @@
+{
+  "name": "a2a-encrypted",
+  "version": "1.0.0",
+  "description": "End-to-end encrypted Agent-to-Agent communication network",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js",
+    "interact": "hardhat run scripts/interact.js",
+    "test": "hardhat test"
+  },
+  "keywords": [
+    "blockchain",
+    "ai",
+    "agent",
+    "encryption",
+    "messaging",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  }
+}
